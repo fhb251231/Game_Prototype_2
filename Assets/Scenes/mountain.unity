@@ -508,7 +508,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1955379356}
   - {fileID: 1422286259}
   - {fileID: 799987980}
   m_Father: {fileID: 1448642447}
@@ -1924,7 +1923,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.w
-      value: -0.0366053
+      value: -0.036605295
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.x
@@ -1936,7 +1935,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.z
-      value: 0.10661451
+      value: 0.10661449
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].Rotation.value.w
@@ -8575,7 +8574,7 @@ Transform:
   - {fileID: 1108707274}
   - {fileID: 2138555975}
   - {fileID: 833632326}
-  - {fileID: 1860488377}
+  - {fileID: 1976735661}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!1001 &774870258
@@ -8904,7 +8903,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 713798160}
-  - {fileID: 1441578849}
   - {fileID: 1079270426}
   - {fileID: 1656636242}
   - {fileID: 942011644}
@@ -37286,7 +37284,7 @@ Transform:
   m_GameObject: {fileID: 1955379355}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1031.468, y: 29.47258, z: 353.64087}
+  m_LocalPosition: {x: 3.1, y: -3.4, z: -7.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -37296,7 +37294,7 @@ Transform:
   - {fileID: 178199141}
   - {fileID: 2114127543}
   - {fileID: 1545898727}
-  m_Father: {fileID: 142592131}
+  m_Father: {fileID: 1448642447}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1966646333
 GameObject:
@@ -37441,6 +37439,11 @@ MonoBehaviour:
   intensityAmount: 0.5
   rangeAmount: 0.05
   speed: 3
+--- !u!4 &1976735661 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5528361569942504402, guid: 7c68d97f323fce440ae12fa8758c8c92, type: 3}
+  m_PrefabInstance: {fileID: 762830326}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1979517750
 GameObject:
   m_ObjectHideFlags: 0
@@ -38058,5 +38061,4 @@ SceneRoots:
   - {fileID: 763981119}
   - {fileID: 1812148278}
   - {fileID: 284011307}
-  - {fileID: 1422286259}
   - {fileID: 967046706}

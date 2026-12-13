@@ -2,6 +2,7 @@
 using UnityEngine;
 using UnityEngine.Playables;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class CutsceneController : MonoBehaviour
 {
@@ -28,7 +29,7 @@ public class CutsceneController : MonoBehaviour
             buttonText.text = "Replay";
         }
 
-        // Cutscene wird gerade abgespielt
+        /* Cutscene wird gerade abgespielt
         else if (director.state == PlayState.Playing)
         {
             buttonText.text = "Pause";
@@ -39,6 +40,7 @@ public class CutsceneController : MonoBehaviour
         {
             buttonText.text = "Resume";
         }
+        */
     }
 
     public void ControlCutscene()
@@ -46,14 +48,18 @@ public class CutsceneController : MonoBehaviour
         // Cutscene starten oder erneut abspielen
         if (!hasStarted || director.time >= director.duration)
         {
-            director.Stop();
-            director.time = 0;
-            director.Play();
 
+            director.Play();
             hasStarted = true;
         }
+        if (hasStarted && director.time == director.duration)
+        {
+            director.time = 0;
+            SceneManager.LoadScene("mountain");
+            hasStarted = false;
+        }
 
-        // Cutscene pausieren
+        /* Cutscene pausieren
         else if (director.state == PlayState.Playing)
         {
             director.Pause();
@@ -64,5 +70,6 @@ public class CutsceneController : MonoBehaviour
         {
             director.Resume();
         }
+        */
     }
 }

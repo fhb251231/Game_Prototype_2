@@ -110,7 +110,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 55
+    m_Start: 56.666666666666664
     m_ClipIn: 0
     m_Asset: {fileID: -6517722046657357224}
     m_Duration: 6
@@ -158,10 +158,10 @@ MonoBehaviour:
     m_PostExtrapolationMode: 1
     m_PreExtrapolationMode: 1
     m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 55
+    m_PreExtrapolationTime: 56.666666666666664
     m_DisplayName: root|revive
   - m_Version: 1
-    m_Start: 60.766666666666666
+    m_Start: 62.43333333333333
     m_ClipIn: 0
     m_Asset: {fileID: -2745925425326281934}
     m_Duration: 17.016666666666666
@@ -170,7 +170,7 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: 0.23333333333333428
-    m_BlendOutDuration: 0.5999999999999943
+    m_BlendOutDuration: 0.5999999999999801
     m_MixInCurve:
       serializedVersion: 2
       m_Curve: []
@@ -212,7 +212,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: root|walk forward RM
   - m_Version: 1
-    m_Start: 77.18333333333334
+    m_Start: 78.85000000000001
     m_ClipIn: 0
     m_Asset: {fileID: -7447397041258329665}
     m_Duration: 3.999999999999986
@@ -220,8 +220,8 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -1989491717421335437}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: 0.5999999999999943
-    m_BlendOutDuration: 0.29999999999998295
+    m_BlendInDuration: 0.5999999999999801
+    m_BlendOutDuration: 0.29999999999999716
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -248,25 +248,7 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -281,7 +263,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: 'root|combat idle '
   - m_Version: 1
-    m_Start: 80.88333333333334
+    m_Start: 82.55
     m_ClipIn: 0
     m_Asset: {fileID: -9080538976822130801}
     m_Duration: 1.433333333333323
@@ -289,53 +271,17 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -1989491717421335437}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: 0.29999999999998295
-    m_BlendOutDuration: 0.3166666666666629
+    m_BlendInDuration: 0.29999999999999716
+    m_BlendOutDuration: 0.31666666666664867
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -350,37 +296,19 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: root|scream
   - m_Version: 1
-    m_Start: 82
+    m_Start: 83.66666666666667
     m_ClipIn: 0.20000000000000284
     m_Asset: {fileID: 7551065833482576340}
-    m_Duration: 3
+    m_Duration: 10.466666666666626
     m_TimeScale: 1
     m_ParentTrack: {fileID: -1989491717421335437}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: 0.3166666666666629
+    m_BlendInDuration: 0.31666666666664867
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4

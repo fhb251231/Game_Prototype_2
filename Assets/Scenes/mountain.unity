@@ -7639,11 +7639,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.w
-      value: -0.03657711
+      value: -0.036577094
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.x
-      value: -0.20515276
+      value: -0.2051528
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.y
@@ -7651,15 +7651,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.z
-      value: 0.10649808
+      value: 0.10649806
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].Rotation.value.w
-      value: 0.019607058
+      value: 0.019607056
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].Rotation.value.x
-      value: -0.08147408
+      value: -0.08147406
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].Rotation.value.y
@@ -7671,11 +7671,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[12].Rotation.value.w
-      value: -0.045070298
+      value: -0.04507029
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[12].Rotation.value.x
-      value: 0.08402614
+      value: 0.08402615
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[12].Rotation.value.y
@@ -7687,7 +7687,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[13].Rotation.value.w
-      value: -0.16126153
+      value: -0.16126151
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[13].Rotation.value.x
@@ -7699,7 +7699,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[13].Rotation.value.z
-      value: 0.4572956
+      value: 0.45729557
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[14].Rotation.value.w
@@ -7719,11 +7719,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[15].Rotation.value.w
-      value: 0.0012958073
+      value: 0.0012957959
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[15].Rotation.value.x
-      value: -0.02859539
+      value: -0.02859501
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[15].Rotation.value.y
@@ -7731,7 +7731,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[15].Rotation.value.z
-      value: 0.030435579
+      value: 0.03043559
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[16].Rotation.value.w
@@ -7747,7 +7747,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[16].Rotation.value.z
-      value: 0.013213509
+      value: 0.01321351
       objectReference: {fileID: 0}
     - target: {fileID: 142244862058207125, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[17].Rotation.value.w
@@ -7963,7 +7963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3289822649482992485, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_InitialState
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3289822649482992485, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_SceneBindings.Array.size
@@ -7979,31 +7979,31 @@ PrefabInstance:
       objectReference: {fileID: 284011308}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -53.518677
+      value: -53.520874
       objectReference: {fileID: 0}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 49.219635
+      value: 49.720383
       objectReference: {fileID: 0}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -425.66772
+      value: -403.44397
       objectReference: {fileID: 0}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.99999976
+      value: -0.0002141276
       objectReference: {fileID: 0}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.00069441897
+      value: -0.00000946092
       objectReference: {fileID: 0}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.00003457191
+      value: 0.99902534
       objectReference: {fileID: 0}
     - target: {fileID: 3883843167111923797, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.000000024007397
+      value: -0.044140503
       objectReference: {fileID: 0}
     - target: {fileID: 5634409329875319647, guid: 671efae66778bdc4a8480ff106c9f795, type: 3}
       propertyPath: AutomaticDolly.Enabled
@@ -9722,7 +9722,6 @@ GameObject:
   - component: {fileID: 539005599}
   - component: {fileID: 539005598}
   - component: {fileID: 539005597}
-  - component: {fileID: 539005596}
   m_Layer: 5
   m_Name: CutsceneButton
   m_TagString: Untagged
@@ -9750,20 +9749,6 @@ RectTransform:
   m_AnchoredPosition: {x: -864, y: -1002}
   m_SizeDelta: {x: 160, y: 45}
   m_Pivot: {x: 1, y: 1}
---- !u!114 &539005596
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 539005594}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce0292a082f93a945aa05cb2405043bb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CutsceneController
-  director: {fileID: 1691458396}
-  buttonText: {fileID: 48881680}
 --- !u!114 &539005597
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9808,9 +9793,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 539005596}
+      - m_Target: {fileID: 1967539045}
         m_TargetAssemblyTypeName: CutsceneController, Assembly-CSharp
-        m_MethodName: ControlCutscene
+        m_MethodName: ReplayCutscene
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -46400,8 +46385,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1812148273}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00069441897, y: 0.00003457191, z: -0.000000024007397, w: 0.99999976}
-  m_LocalPosition: {x: 522.00977, y: 143.24146, z: 590.3323}
+  m_LocalRotation: {x: -0.00000946091, y: 0.99902534, z: -0.044140503, w: -0.00021412737}
+  m_LocalPosition: {x: 522.00757, y: 143.7422, z: 612.556}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47251,6 +47236,7 @@ GameObject:
   - component: {fileID: 1967539043}
   - component: {fileID: 1967539042}
   - component: {fileID: 1967539041}
+  - component: {fileID: 1967539045}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -47341,6 +47327,20 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1967539045
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967539040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce0292a082f93a945aa05cb2405043bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CutsceneController
+  director: {fileID: 1691458396}
+  replayButton: {fileID: 539005594}
 --- !u!1001 &1969228773
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -1,7 +1,6 @@
 
 using UnityEngine;
 using UnityEngine.Playables;
-using TMPro;
 using UnityEngine.SceneManagement;
 
 public class CutsceneController : MonoBehaviour
@@ -9,67 +8,29 @@ public class CutsceneController : MonoBehaviour
     // Playable Director der Cutscene
     public PlayableDirector director;
 
-    // Beschriftung des Buttons
-    public TMP_Text buttonText;
+    // Replay-Button
+    public GameObject replayButton;
 
-    // Speichert, ob die Cutscene bereits gestartet wurde
-    private bool hasStarted = false;
+    void Start()
+    {
+        // Button beim Laden der Szene ausblenden
+        replayButton.SetActive(false);
+    }
 
     void Update()
     {
-        // Button vor dem ersten Start
-        if (!hasStarted)
+        // Prüfen, ob die Timeline ihr Ende erreicht hat
+        if (director.time >= director.duration - 0.001)
         {
-            buttonText.text = "Play";
+            // Replay-Button einblenden
+            replayButton.SetActive(true);
         }
-
-        // Cutscene ist am Ende angekommen
-        else if (director.time >= director.duration)
-        {
-            buttonText.text = "Replay";
-        }
-
-        /* Cutscene wird gerade abgespielt
-        else if (director.state == PlayState.Playing)
-        {
-            buttonText.text = "Pause";
-        }
-
-        // Cutscene wurde pausiert
-        else
-        {
-            buttonText.text = "Resume";
-        }
-        */
     }
 
-    public void ControlCutscene()
+    public void ReplayCutscene()
     {
-        // Cutscene starten oder erneut abspielen
-        if (!hasStarted || director.time >= director.duration)
-        {
-
-            director.Play();
-            hasStarted = true;
-        }
-        if (hasStarted && director.time == director.duration)
-        {
-            director.time = 0;
-            SceneManager.LoadScene("mountain");
-            hasStarted = false;
-        }
-
-        /* Cutscene pausieren
-        else if (director.state == PlayState.Playing)
-        {
-            director.Pause();
-        }
-
-        // Cutscene fortsetzen
-        else
-        {
-            director.Resume();
-        }
-        */
+        // Gesamte aktuelle Szene neu laden
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex);
     }
 }
